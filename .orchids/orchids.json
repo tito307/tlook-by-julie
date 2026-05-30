@@ -1,0 +1,7 @@
+{
+  "startupCommands": [
+    "cd tlook && npm install; npm run dev -- --port 3000 --host"
+  ],
+  "projectId": "6ccd330b-fab4-48ac-8ff0-bcf2d3d65f69",
+  "templateId": "any"
+}
