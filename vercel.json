@@ -1,0 +1,9 @@
+{
+  "buildCommand": "cd tlook && npm install && npm run build",
+  "outputDirectory": "tlook/dist",
+  "installCommand": "echo 'skip root install'",
+  "framework": null,
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
